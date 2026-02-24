@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[4433,["/_next/static/chunks/968dca3bb1777944.js","/_next/static/chunks/0b405d5cdddd9a7d.js","/_next/static/chunks/fedf7072afaae0bd.js","/_next/static/chunks/bacebe9431467017.js","/_next/static/chunks/a1f191fa61be37e7.js","/_next/static/chunks/caa7c4922f5c0675.js"],"default"]
+3:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"nHYwCpwoGN4Pw5r_1_HwP","rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"german-pretzel-protein-bites"}],[["$","script","script-0",{"src":"/_next/static/chunks/a1f191fa61be37e7.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/caa7c4922f5c0675.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
